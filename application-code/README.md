@@ -52,8 +52,7 @@ The architecture includes Auto Scaling, Health Checks, and Security Groups to en
 ├── app-tier/           # Node.js backend API
 ├── web-tier/           # HTML/React UI + Nginx config
 ├── nginx.conf          # Web server reverse proxy config
-├── README.md           # Project overview (this file)
-└── architecture.png    # Diagram of the 3-tier setup (optional)
+└── README.md           # Project overview (this file)
 
 🚀 Getting Started
 
